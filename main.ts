@@ -6,3 +6,4 @@ const proof =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", proof + "\n", "utf8");
+// A quiet pause before the kettle clicks.
